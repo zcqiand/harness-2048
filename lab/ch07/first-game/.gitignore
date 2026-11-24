@@ -1,0 +1,6 @@
+# ch7 first-game lab 工程本地排除（构建产物与过程件不入库）
+node_modules/
+dist/
+*.tsbuildinfo
+_work/runs/
+_work/dryrun/

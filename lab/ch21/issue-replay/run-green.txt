@@ -1,0 +1,11 @@
+# ch21 Step D 修复臂补档（2026-11-24）：复绿态复跑档（修复版 engine 原样副本，无缺陷注入）。
+# ① issue-replay.py 复跑（exit 0，diverge_at=none，正文 21.3 工具复跑句）：
+# issue-replay 对象：run-log.json（教学态）
+[REPLAY] puzzle=p-20261124 steps=18 spawns=19
+[SUMMARY] steps=18 diverge_at=none match=true
+# ② assert_replay.py 复跑（exit 0，all_green=true，正文清单21-8）：
+[PASS] A1 回放步数一致 recorded=18 replayed=18
+[PASS] A2 逐步全等 首个失配步=none
+[PASS] A3 终局局面全等 recorded=[2 16 4 2/4 2 0 0/8 0 0 0/2 0 0 0] replayed=[2 16 4 2/4 2 0 0/8 0 0 0/2 0 0 0]
+summary: pass=3 fail=0
+all_green=true

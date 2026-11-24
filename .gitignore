@@ -8,3 +8,4 @@ _work/
 
 # suite 门禁运行产物
 .state/
+__pycache__/

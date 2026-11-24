@@ -1,0 +1,39 @@
+{
+  "round": 1,
+  "dry_run": false,
+  "codex_skipped": false,
+  "infra_fail": false,
+  "workdir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\ch07loop\\impl-r1",
+  "workdir_kept": true,
+  "start": "2026-11-23T02:22:38",
+  "end": "2026-11-23T02:33:43",
+  "duration_sec": 664.8,
+  "codex_sec": 656.2,
+  "build_sec": 6.6,
+  "judge_sec": 2.0,
+  "codex_exit": 0,
+  "codex_version": "codex-cli 0.171.0",
+  "build_ok": true,
+  "build_exit": 0,
+  "levels": {
+    "render_ok": true,
+    "structure_ok": true,
+    "behavior_ok": true
+  },
+  "passed": true,
+  "category": "通过（③全绿）",
+  "judge_collection_error": null,
+  "tests": {
+    "[2,2,2,2] → [4,4,0,0]，得 8 分（合并一次规则）": "passed",
+    "[0,2,0,2] → [4,0,0,0]，得 4 分": "passed",
+    "[4,2,2,0] → [4,4,0,0]，得 4 分（不相邻同值不跨位合并）": "passed",
+    "[2,0,0,0] → [2,0,0,0]，得 0 分": "passed",
+    "确定性：同题号同走子序列，最终局面与分数一致": "passed",
+    "无效移动不进日志：moved=false、cells/score/spawns 不变": "passed",
+    "悔棋=日志前缀重放：replay(prefix) 与逐步步进到该步的状态一致": "passed",
+    "满板可合并=可动；满板无相邻同值=dead": "passed",
+    "长局重放：2000 步 replay 与逐步步进一致且 <100ms": "passed",
+    "生成权重 9:1：固定种子下连续 2000 次生成里 2 明显占多数（>1600）": "passed"
+  },
+  "vitest_exit": 0
+}
