@@ -12,7 +12,7 @@ interface ScoreBarProps {
 
 export default function ScoreBar({ puzzleId, score, best, streakDays, canUndo, onUndo }: ScoreBarProps) {
   return (
-    <section className="score-bar" aria-label="score-bar">
+    <section className="score-bar" data-fn="M05.F01.I03" aria-label="score-bar">
       <div className="puzzle-no" aria-label="puzzle-id">
         #{puzzleId}
       </div>

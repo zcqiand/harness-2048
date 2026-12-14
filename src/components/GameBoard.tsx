@@ -35,7 +35,7 @@ export default function GameBoard({ cells, lastMove }: GameBoardProps) {
   const gridKey = lastMove === null ? "static" : String(lastMove.seq);
 
   return (
-    <div className="board-frame" aria-label="board" role="grid">
+    <div className="board-frame" data-fn="M05.F01.I02" aria-label="board" role="grid">
       <div
         key={gridKey}
         className={`board-grid ${slideClass}`}

@@ -18,7 +18,7 @@ export default function ReviewPage({ puzzleId, record }: ReviewPageProps) {
   const frame = replay(puzzleId, record.moves.slice(0, step));
 
   return (
-    <section className="review-page" aria-label="review-page">
+    <section className="review-page" data-fn="M05.F02.I01" aria-label="review-page">
       <h2 className="review-headline">第 #{puzzleId} 期 · 完赛</h2>
       <p className="review-meta">
         本局成绩 {record.score} 分 · 最大块 {record.maxTile} · 共 {record.moves.length} 步

@@ -15,7 +15,7 @@ export default function RecordsBook({ records, streakDays }: RecordsBookProps) {
   const clips = records.slice().sort((a, b) => b.puzzleId.localeCompare(a.puzzleId));
 
   return (
-    <section className="records-book" aria-label="records-book">
+    <section className="records-book" data-fn="M05.F02.I03" aria-label="records-book">
       <h2 className="records-headline">剪报成绩册</h2>
       <div className="records-stats">
         <div className="score-box">

@@ -12,7 +12,7 @@ interface ReplayBarProps {
 
 export default function ReplayBar({ totalSteps, step, onStep }: ReplayBarProps) {
   return (
-    <div className="replay-bar" aria-label="replay-bar">
+    <div className="replay-bar" data-fn="M05.F02.I02" aria-label="replay-bar">
       <button
         type="button"
         className="replay-btn"

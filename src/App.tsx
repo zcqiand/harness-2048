@@ -236,7 +236,7 @@ export default function App() {
   const finishedRecord = playing ? null : (records.find((r) => r.puzzleId === puzzleId) ?? null);
 
   return (
-    <main className="page">
+    <main className="page" data-fn="M05.F01.I01">
       <header>
         <p className="masthead-kicker">每日同题 · 种子局</p>
         <h1 className="masthead-title">2048 号外</h1>

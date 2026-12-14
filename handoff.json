@@ -1,0 +1,229 @@
+{
+  "_schema": "code-suite-handoff v1",
+  "_note": "写书的事实底，非逐字引用源。book 引用该 tag 的终态文件(带 source=)；此清单供作者对账建造顺序。",
+  "project": "harness-2048",
+  "tag": "v0.1.1-20261120",
+  "stack": "react-ts",
+  "gate_proof": {
+    "tag": "v0.1.1-20261120",
+    "checked_at": "2026-11-20T06:49:49+00:00",
+    "verified": false,
+    "all_green": true,
+    "method": "operator-asserted"
+  },
+  "function_tree": [
+    {
+      "fn_id": "M01.F01.I01",
+      "name": "GRID_SIZE 与 emptyBoard",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F02.I01",
+      "name": "WIN_TILE/SPAWN_VALUES/DIRECTIONS",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F01.I01",
+      "name": "puzzleIdFor/currentPuzzleId",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F02.I01",
+      "name": "fnv1a/mulberry32/createDailyRng",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F01.I01",
+      "name": "slideLine 单行滑动合并",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I01",
+      "name": "initialState 每日种子初始局",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I02",
+      "name": "applyMove 走子",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I03",
+      "name": "replay 步日志重放",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I04",
+      "name": "isDead/maxTile 判定",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I05",
+      "name": "pickSpawnValue 新块取值",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F01.I01",
+      "name": "loadRecords/saveRecord/bestScore/streak",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F02.I01",
+      "name": "loadRun/saveRun/clearRun",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F02.I02",
+      "name": "saveWinSeen/loadWinSeen",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F03.I01",
+      "name": "isWellFormedRecord/sanitizeRecords",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F01.I01",
+      "name": "App 对局状态机",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F01.I02",
+      "name": "GameBoard 棋盘渲染",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F01.I03",
+      "name": "ScoreBar 计分条",
+      "type": "按钮",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F02.I01",
+      "name": "ReviewPage 完赛回看页",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F02.I02",
+      "name": "ReplayBar 回放条",
+      "type": "按钮",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F02.I03",
+      "name": "RecordsBook 剪报成绩册",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F03.I01",
+      "name": "WinBanner 号外卡",
+      "type": "报表",
+      "status": "已上线"
+    }
+  ],
+  "trace": [],
+  "source_index": [
+    {
+      "fn_id": "M01.F01.I01",
+      "source_paths": [
+        "src\\lib\\board.ts"
+      ]
+    },
+    {
+      "fn_id": "M01.F02.I01",
+      "source_paths": [
+        "src\\lib\\contract.ts"
+      ]
+    },
+    {
+      "fn_id": "M02.F01.I01",
+      "source_paths": [
+        "src\\lib\\daily.ts"
+      ]
+    },
+    {
+      "fn_id": "M02.F02.I01",
+      "source_paths": [
+        "src\\lib\\rng.ts"
+      ]
+    },
+    {
+      "fn_id": "M03.F01.I01",
+      "source_paths": [
+        "src\\lib\\game.ts"
+      ]
+    },
+    {
+      "fn_id": "M04.F01.I01",
+      "source_paths": [
+        "src\\lib\\history.ts"
+      ]
+    },
+    {
+      "fn_id": "M04.F03.I01",
+      "source_paths": [
+        "src\\records-guard.ts"
+      ]
+    },
+    {
+      "fn_id": "M05.F01.I01",
+      "source_paths": [
+        "src\\App.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F01.I02",
+      "source_paths": [
+        "src\\components\\GameBoard.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F01.I03",
+      "source_paths": [
+        "src\\components\\ScoreBar.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F02.I01",
+      "source_paths": [
+        "src\\components\\ReviewPage.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F02.I02",
+      "source_paths": [
+        "src\\components\\ReplayBar.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F02.I03",
+      "source_paths": [
+        "src\\components\\RecordsBook.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F03.I01",
+      "source_paths": [
+        "src\\components\\WinBanner.tsx"
+      ]
+    }
+  ]
+}

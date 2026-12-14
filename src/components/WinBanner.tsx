@@ -8,7 +8,7 @@ interface WinBannerProps {
 
 export default function WinBanner({ puzzleId, onDismiss }: WinBannerProps) {
   return (
-    <div className="win-overlay" role="alertdialog" aria-label="victory-banner">
+    <div className="win-overlay" data-fn="M05.F03.I01" role="alertdialog" aria-label="victory-banner">
       <div className="win-card">
         <p className="win-extra">号外</p>
         <h2 className="win-headline">2048 达成！</h2>
